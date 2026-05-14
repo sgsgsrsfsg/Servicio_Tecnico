@@ -1,0 +1,392 @@
+<!-- 
+==========================================================================
+DECLARACIÓN DEL DOCUMENTO
+==========================================================================
+Le dice al navegador (Chrome, Edge) que estamos usando HTML5, la versión más moderna.
+-->
+<!DOCTYPE html>
+<html lang="es"> <!-- Definimos el idioma en español. Ayuda al SEO (Google) y a los lectores de pantalla -->
+<head>
+    <!-- ==========================================================================
+         CABEZA DEL DOCUMENTO (HEAD)
+         Aquí va toda la configuración "invisible" de la página.
+         ========================================================================== -->
+    
+    <meta charset="UTF-8"> <!-- Permite usar la letra 'ñ', tildes y caracteres especiales sin que salgan símbolos raros -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Súper importante: Hace que la página sea responsiva y se adapte a celulares -->
+    
+    <title>WILLYTEC | Soporte Técnico y Seguridad</title> <!-- El título que aparece en la pestaña del navegador -->
+    
+    <!-- CONEXIÓN A GOOGLE FONTS: Importamos las fuentes tipográficas 'Montserrat' y 'Poppins' -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- CONEXIÓN A FONT AWESOME: Librería externa para poder usar íconos (como el de WhatsApp o la lupa) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- CONEXIÓN A NUESTRO CSS: Enlaza este HTML con tu archivo style.css para darle los colores y el diseño -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==========================================================================
+         CUERPO DEL DOCUMENTO (BODY)
+         Aquí va todo el contenido visible para el usuario.
+         ========================================================================== -->
+
+    <!-- ==========================================
+         1. CABECERA Y MENÚ DE NAVEGACIÓN
+         ========================================== -->
+    <header> <!-- Etiqueta semántica para la parte superior de la web -->
+        <nav> <!-- Etiqueta semántica específica para el menú de navegación -->
+            
+            <!-- Logo de la empresa. Al darle clic (a href="#inicio"), te lleva arriba de la página -->
+            <a href="#inicio" class="logo-link">
+                <img src="img/logo.png" alt="Logo WILLYTEC" class="logo-img"> 
+                <!-- El atributo 'alt' es obligatorio por accesibilidad: describe la imagen si esta no carga -->
+            </a>
+            
+            <!-- Lista desordenada (ul) con los elementos de la lista (li) que forman el menú -->
+            <ul>
+                <!-- Los 'href' con '#' apuntan a los 'id' de las secciones de abajo. Así funciona el scroll suave -->
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#album">Local</a></li>
+                <li><a href="#testimonios">Clientes</a></li>
+                <li><a href="#precios">Tarifas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==========================================
+         2. SECCIÓN PRINCIPAL (HERO / PORTADA)
+         ========================================== -->
+    <section id="inicio" class="hero"> <!-- Agrupamos este contenido en un 'section'. El id="inicio" lo conecta con el menú -->
+        <div class="hero-content"> <!-- 'div' es una caja genérica para agrupar elementos y darles diseño con CSS -->
+            <h1>WILLYTEC</h1> <!-- Título de nivel 1 (El más importante para SEO, solo debe haber uno por página) -->
+            <h2><span>Alto Rendimiento</span> en Tecnología y Seguridad</h2> <!-- Subtítulo -->
+            <p>Servicio profesional a domicilio en mantenimiento de computadoras, instalación de cámaras de seguridad y sistemas de alarmas avanzados en el sur de Quito.</p>
+            
+            <!-- Botón de WhatsApp con enlace directo al número. target="_blank" abre una nueva pestaña -->
+            <a href="https://wa.me/593984315622" target="_blank" class="btn-llamativo">
+                <i class="fab fa-whatsapp"></i> Agendar Cita Ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- Barra decorativa de marcas patrocinadoras -->
+    <div class="marcas-banner">
+        <p>ESPECIALISTAS EN LAS MEJORES MARCAS DEL MERCADO</p>
+        <div class="marcas-iconos">
+            <!-- Las etiquetas <i> se usan aquí para inyectar los íconos de FontAwesome -->
+            <span><i class="fab fa-windows"></i> Windows</span>
+            <span><i class="fab fa-apple"></i> Apple</span>
+            <span><i class="fas fa-microchip"></i> Intel / AMD</span>
+            <span><i class="fas fa-video"></i> Hikvision / Dahua</span>
+        </div>
+    </div>
+
+    <!-- Etiqueta <hr> crea una línea horizontal divisoria (la modificamos en CSS para que brille) -->
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         3. SECCIÓN DE SERVICIOS
+         ========================================== -->
+    <section id="servicios">
+        <h2>Nuestros <span>Servicios Elite</span></h2>
+        <p>Soluciones integrales con garantía técnica y soporte especializado.</p>
+
+        <!-- Contenedor general para poner las tarjetas una al lado de la otra (Flexbox en CSS) -->
+        <div class="servicios-contenedor">
+            
+            <!-- Tarjeta 1: Informática -->
+            <div class="servicio-bloque">
+                <i class="fas fa-laptop-medical icono-servicio"></i>
+                <h3>Área Informática</h3> <!-- Título nivel 3 -->
+                <ul>
+                    <li>Reparación de computadoras y laptops.</li>
+                    <li>Mantenimiento preventivo completo.</li>
+                    <li>Ensamble de PCs personalizadas/Gamer.</li>
+                    <li>Formateo e instalación de software.</li>
+                    <li>Repotenciación de velocidad (SSD/RAM).</li>
+                </ul>
+            </div>
+
+            <!-- Tarjeta 2: Seguridad -->
+            <div class="servicio-bloque bloque-seguridad">
+                <i class="fas fa-shield-alt icono-servicio"></i>
+                <h3>Seguridad Electrónica</h3>
+                <ul>
+                    <li>Instalación de cámaras CCTV de alta definición.</li>
+                    <li>Configuración de alarmas residenciales.</li>
+                    <li>Instalación de botones de pánico.</li>
+                    <li>Mantenimiento técnico de sistemas de vigilancia.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         4. SECCIÓN DE PROCESO DE TRABAJO
+         ========================================== -->
+    <section id="proceso">
+        <h2>¿Cómo <span>Trabajamos?</span></h2>
+        <p>Un proceso transparente y rápido para que recuperes tu equipo o asegures tu hogar sin demoras.</p>
+        
+        <div class="proceso-grid">
+            <!-- Cada tarjeta de paso tiene su icono, título y un div flotante para el número -->
+            <div class="paso-card">
+                <div class="paso-numero">1</div>
+                <i class="fas fa-search"></i>
+                <h3>Diagnóstico</h3>
+                <p>Revisión profunda a nivel de hardware y software para detectar la raíz del problema.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">2</div>
+                <i class="fas fa-file-invoice-dollar"></i>
+                <h3>Cotización</h3>
+                <p>Te presentamos un presupuesto claro, sin cargos ocultos y con opciones de mejora.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">3</div>
+                <i class="fas fa-tools"></i>
+                <h3>Ejecución</h3>
+                <p>Realizamos el trabajo en nuestro laboratorio con herramientas anti-estática de precisión.</p>
+            </div>
+            <div class="paso-card">
+                <div class="paso-numero">4</div>
+                <i class="fas fa-check-circle"></i>
+                <h3>Entrega</h3>
+                <p>Pruebas de estrés finales y entrega del equipo con garantía de servicio.</p>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         5. GALERÍA DE FOTOS (ÁLBUM)
+         ========================================== -->
+    <section id="album">
+        <h2>Galería de <span>Nuestro Laboratorio</span></h2>
+        <p>Equipados con tecnología de punta para cuidar tus dispositivos.</p>
+        
+        <div class="galeria-grid">
+            <!-- La etiqueta <img> inserta la imagen. 'src' indica la ruta donde está el archivo -->
+            <div class="foto">
+                <img src="img/local1.png" alt="Fachada de Willytec">
+                <p>Nuestra Fachada</p>
+            </div>
+            <div class="foto">
+                <img src="img/local2.jpeg" alt="Mesa de reparación">
+                <p>Laboratorio Técnico</p>
+            </div>
+            <div class="foto">
+                <img src="img/local3.jpeg" alt="Exhibición de cámaras Hikvision">
+                <p>Equipos de Seguridad</p>
+            </div>
+            <div class="foto">
+                <img src="img/local4.jpeg" alt="Área de atención a clientes">
+                <p>Atención al Cliente</p>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         6. TESTIMONIOS DE CLIENTES
+         ========================================== -->
+    <section id="testimonios">
+        <h2>Lo que dicen <span>Nuestros Clientes</span></h2>
+        <p>La confianza del sector de El Calzado y el sur de Quito nos respalda.</p>
+
+        <div class="testimonios-grid">
+            <div class="testimonio-card">
+                <div class="estrellas">
+                    <!-- Iconos de estrellas doradas para simular un sistema de rating -->
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Llevé mi laptop gaming porque se calentaba mucho. Le hicieron mantenimiento en menos de 2 horas. Excelente."</p>
+                <h4>- Carlos Mendoza</h4>
+            </div>
+            <div class="testimonio-card">
+                <div class="estrellas">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Instalaron 4 cámaras en mi local. Quedó todo súper ordenado, sin cables colgando y me explicaron la app."</p>
+                <h4>- Andrea Villalba</h4>
+            </div>
+            <div class="testimonio-card">
+                <div class="estrellas">
+                    <!-- 'fa-star-half-alt' pinta media estrella para darle realismo -->
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>"Mi compu no prendía y recuperaron mi tesis. Le pusieron un disco SSD y quedó más rápida que cuando la compré."</p>
+                <h4>- Mateo Ruiz</h4>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         7. TABLA DE TARIFAS Y PRECIOS
+         ========================================== -->
+    <section id="precios">
+        <h2>Tarifas y <span>Consultas Base</span></h2>
+        <p>Precios sugeridos. Incluyen visita técnica a domicilio en el sector de El Calzado.</p>
+
+        <div class="tabla-contenedor">
+            <table> <!-- Etiqueta principal para crear una tabla de datos -->
+                <thead> <!-- Cabeza de la tabla -->
+                    <tr> <!-- Table Row: Crea una fila -->
+                        <th><i class="fas fa-tools"></i> Servicio</th> <!-- Table Header: Celda de título -->
+                        <th><i class="fas fa-info-circle"></i> Detalles</th>
+                        <th><i class="fas fa-dollar-sign"></i> Precio</th>
+                    </tr>
+                </thead>
+                <tbody> <!-- Cuerpo principal de la tabla -->
+                    <tr>
+                        <td>Mantenimiento PC/Laptop</td> <!-- Table Data: Celda normal con información -->
+                        <td>Limpieza física y cambio de pasta térmica de alto rendimiento</td>
+                        <td class="precio">$30.00</td>
+                    </tr>
+                    <tr>
+                        <td>Formateo Completo</td>
+                        <td>S.O., Drivers y Programas esenciales actualizados</td>
+                        <td class="precio">$25.00</td>
+                    </tr>
+                    <tr>
+                        <td>Instalación de Cámaras</td>
+                        <td>Configuración de DVR y 4 puntos de video HD</td>
+                        <td class="precio">$200.00</td>
+                    </tr>
+                    <tr>
+                        <td>Alarma y Botón de Pánico</td>
+                        <td>Instalación de sensores y enlace a celular</td>
+                        <td class="precio">$60.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         8. PREGUNTAS FRECUENTES (FAQ)
+         ========================================== -->
+    <section id="faq">
+        <h2>Preguntas <span>Frecuentes</span></h2>
+        <p>Aclaramos tus dudas rápidamente.</p>
+
+        <div class="faq-grid">
+            <div class="faq-card">
+                <h3><i class="fas fa-question-circle"></i> ¿Tienen garantía?</h3>
+                <p>Sí, todos nuestros trabajos tienen garantía técnica de 30 a 90 días dependiendo del servicio.</p>
+            </div>
+            <div class="faq-card">
+                <h3><i class="fas fa-question-circle"></i> ¿Cobran visita a domicilio?</h3>
+                <p>En el sector de El Calzado y zonas cercanas, la revisión no tiene costo si se aprueba el trabajo.</p>
+            </div>
+            <div class="faq-card">
+                <h3><i class="fas fa-question-circle"></i> ¿Cuánto tarda un mantenimiento?</h3>
+                <p>Un mantenimiento preventivo suele tardar entre 2 y 4 horas en nuestro laboratorio.</p>
+            </div>
+            <div class="faq-card">
+                <h3><i class="fas fa-question-circle"></i> ¿Venden repuestos?</h3>
+                <p>Sí, podemos proveerte discos, memorias y cámaras a buenos precios, o solo cobrarte la instalación si tú los traes.</p>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         9. MULTIMEDIA (VIDEO Y MAPA DE GOOGLE)
+         ========================================== -->
+    <section id="media">
+        <h2>Multimedia y <span>Ubicación</span></h2>
+        
+        <h3>Video de Demostración</h3>
+        <!-- Etiqueta <video>. 'controls' agrega los botones de play, pausa y volumen por defecto del navegador -->
+        <video controls class="media-elemento">
+            <source src="video/demo-trabajo.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video. <!-- Texto de respaldo si el navegador es muy viejo -->
+        </video>
+
+        <h3 style="margin-top: 40px;">¿Dónde estamos ubicados?</h3>
+        <p><i class="fas fa-map-marker-alt" style="color: var(--accent-pink);"></i> Matriz: Av. Cardenal de la Torre, sector El Calzado, Quito.</p>
+        
+        <!-- Iframe: Permite incrustar una página web externa dentro de la nuestra (en este caso, un mapa de Google Maps) -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7684074218843!2d-78.5323!3d-0.2456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTQnNDQuMiJTIDc4wrAzMSc1Ni4zIlc!5e0!3m2!1ses!2sec!4v1620000000000!5m2!1ses!2sec" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="media-elemento map-glow"></iframe>
+    </section>
+
+    <hr class="divisor-glow">
+
+    <!-- ==========================================
+         10. FORMULARIO DE CONTACTO (CONEXIÓN AL BACKEND PHP)
+         ========================================== -->
+    <section id="contacto">
+        <h2>Inicia tu <span>Requerimiento Técnico</span></h2>
+        <p>Ingresa los detalles para registrar tu solicitud en nuestro sistema central.</p>
+        
+        <!-- ETIQUETA FORM: Define un formulario. 
+             - action="registrar.php": Indica a qué archivo se enviarán los datos al hacer clic en enviar.
+             - method="POST": Envía los datos de forma oculta y segura (a diferencia de GET que los muestra en la URL). -->
+        <form action="registrar.php" method="POST">
+            
+            <!-- 'label' sirve como etiqueta para el campo de texto. -->
+            <label for="nombre">Nombre Completo:</label>
+            <!-- 'input type="text"' crea una caja de texto de una sola línea.
+                 IMPORTANTE: El atributo 'name="nombre"' es la variable exacta que nuestro archivo PHP va a leer. 
+                 'required' obliga al usuario a llenar el campo antes de enviar. -->
+            <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+
+            <label for="correo">Correo Electrónico:</label>
+            <!-- type="email" valida automáticamente que el texto contenga un "@" y un dominio -->
+            <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+
+            <label for="telefono">Teléfono / WhatsApp:</label>
+            <input type="tel" id="telefono" name="telefono" required placeholder="099 XXXXXXX">
+
+            <label for="tipo_servicio">Categoría del Servicio:</label>
+            <!-- 'select' crea una lista desplegable. Los 'option' son las alternativas elegibles -->
+            <select id="tipo_servicio" name="tipo_servicio" required>
+                <option value="" disabled selected>Selecciona un área...</option>
+                <option value="mantenimiento">Mantenimiento Computadoras</option>
+                <option value="repotenciacion">Repotenciación / Ensamble Gamer</option>
+                <option value="camaras">Cámaras de Seguridad</option>
+                <option value="alarmas">Sistemas de Alarma</option>
+            </select>
+
+            <label for="marca">Marca del Equipo (Opcional):</label>
+            <input type="text" id="marca" name="marca" placeholder="Ej: MSI, Hikvision...">
+
+            <label for="modelo">Modelo Exacto (Opcional):</label>
+            <input type="text" id="modelo" name="modelo" placeholder="Ej: Raider GE78, DS-2CE...">
+
+            <label for="descripcion">Descripción del requerimiento:</label>
+            <!-- 'textarea' crea una caja de texto de múltiples líneas para mensajes largos -->
+            <textarea id="descripcion" name="descripcion" rows="4" required placeholder="Describe los síntomas o lo que necesitas instalar..."></textarea>
+
+            <!-- Botón de tipo 'submit'. Al darle clic, empaqueta los datos de los 'name' y dispara la acción del 'form' hacia PHP -->
+            <button type="submit">Enviar Solicitud a Sistema</button>
+        </form>
+    </section>
+
+    <!-- ==========================================
+         11. PIE DE PÁGINA (FOOTER)
+         ========================================== -->
+    <footer> <!-- Etiqueta semántica para el fondo final de la página -->
+        <p>© 2026 <span class="logo-footer">WILLYTEC</span> - High Performance Solutions.</p>
+        <p>Av. Cardenal de la Torre, El Calzado, Quito.</p>
+        <p class="contacto-footer">davidchiluisa966@gmail.com | <i class="fab fa-whatsapp"></i> 0984315622</p>
+    </footer>
+
+</body>
+</html>
